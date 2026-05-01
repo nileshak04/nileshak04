@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Web Developer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Port<span>folio.</span></a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-btn" title="Toggle Theme"><i class="fas fa-moon"></i></button></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero" class="hero">
+            <div class="hero-content hidden">
+                <img src="n2.png" alt="Nilesh Raikwar" class="profile-img">
+                <p class="greeting">Hello, World! I am</p>
+                <h1 class="name">Nilesh <span>Raikwar</span></h1>
+                <p class="role">CSE Cyber B.Tech Student & Web Developer</p>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Bhopal, India</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Discover More <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/nileshak04" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/nilesh-raikwar-8366403b8" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/iamniileshhh" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:nileshkashyap047@gmail.com" title="Gmail"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual hidden">
+                <div class="glass-card main-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre><code>
+<span class="keyword">const</span> <span class="variable">developer</span> = {
+    <span class="property">name</span>: <span class="string">"Nilesh Raikwar"</span>,
+    <span class="property">role</span>: <span class="string">"Web Developer"</span>,
+    <span class="property">location</span>: <span class="string">"Bhopal"</span>,
+    <span class="property">skills</span>: [<span class="string">"HTML/CSS"</span>, <span class="string">"JS"</span>, <span class="string">"Java"</span>]
+};
+
+<span class="keyword">developer</span>.<span class="method">code()</span>;
+                    </code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title hidden">About <span>Me</span></h2>
+                <div class="about-grid hidden">
+                    <div class="about-text glass-panel">
+                        <p>I am a final-year <strong>B.Tech CSE (Cyber)</strong> student at <strong>NRI Institute of Research and Technology</strong> in Bhopal. I have a strong passion for technology, web development, and cyber security.</p>
+                        <p>I love building beautiful, responsive, and dynamic web applications. My journey in tech involves continuously learning and applying new skills to create stunning and efficient user experiences.</p>
+                        <ul class="about-info">
+                            <li><span><i class="fas fa-graduation-cap"></i> Education:</span> B.Tech CSE (Cyber)</li>
+                            <li><span><i class="fas fa-university"></i> College:</span> NRI Institute of Research and Technology</li>
+                            <li><span><i class="fas fa-compass"></i> City:</span> Bhopal, MP</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats glass-panel">
+                        <div class="stat-item">
+                            <h3>Web Dev</h3>
+                            <p>Frontend & UI/UX</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>Java</h3>
+                            <p>Core & OOPs</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>Cyber</h3>
+                            <p>Network & Security Basics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title hidden">My <span>Skills</span></h2>
+                <div class="skills-grid hidden">
+                    
+                    <div class="skill-card glass-panel">
+                        <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+                        <h3>HTML5</h3>
+                        <p>Semantic & Accessible Structure</p>
+                    </div>
+
+                    <div class="skill-card glass-panel">
+                        <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+                        <h3>CSS3</h3>
+                        <p>Animations, Grid & Flexbox</p>
+                    </div>
+
+                    <div class="skill-card glass-panel">
+                        <div class="skill-icon js"><i class="fab fa-js"></i></div>
+                        <h3>JavaScript</h3>
+                        <p>DOM Manipulation & Logic</p>
+                    </div>
+
+                    <div class="skill-card glass-panel">
+                        <div class="skill-icon java"><i class="fab fa-java"></i></div>
+                        <h3>Java</h3>
+                        <p>Object-Oriented Programming</p>
+                    </div>
+
+                    <div class="skill-card glass-panel">
+                        <div class="skill-icon cyber"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Cyber Security</h3>
+                        <p>B.Tech Specialization</p>
+                    </div>
+
+                    <div class="skill-card glass-panel">
+                        <div class="skill-icon tools"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Dev Tools</h3>
+                        <p>Git, VS Code, Responsive Design</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title hidden">Get In <span>Touch</span></h2>
+                <div class="contact-content hidden">
+                    <p class="contact-subtitle">Currently looking for new opportunities in Web Development. My inbox is always open!</p>
+                    <a href="mailto:nileshkashyap047@gmail.com" class="btn btn-primary contact-btn">To Connect <i class="fas fa-paper-plane"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> | Crafted with <i class="fas fa-heart" style="color:#ff3366;"></i> in Bhopal</p>
+        <p class="footer-institute">Designed by Nilesh Raikwar</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
